@@ -1,0 +1,6 @@
+[
+  { "email": "ho.ten.tv1@sis.hust.edu.vn", "fullName": "Họ Tên Thành Viên 1", "phone": null, "roles": ["user-manager"] },
+  { "email": "ho.ten.tv2@sis.hust.edu.vn", "fullName": "Họ Tên Thành Viên 2", "phone": null, "roles": ["auditor"] },
+  { "email": "ban.ngoi.canh.1@sis.hust.edu.vn", "fullName": "Họ Tên Bạn Ngồi Cạnh 1", "phone": null, "roles": ["member"] },
+  { "email": "ban.ngoi.canh.2@sis.hust.edu.vn", "fullName": "Họ Tên Bạn Ngồi Cạnh 2", "phone": null, "roles": ["tro-giang"] }
+]
