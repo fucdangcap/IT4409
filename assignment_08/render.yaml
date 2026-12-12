@@ -3,7 +3,7 @@ services:
     name: it4409-rbac-api
     runtime: node
     plan: free
-    rootDir: backend
+    rootDir: assignment_08/backend
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /health
