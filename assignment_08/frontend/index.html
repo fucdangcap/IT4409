@@ -77,7 +77,7 @@
     // Chỉ đổi dòng này khi chuyển Backend (local / mock server / bản triển khai online).
     const API_BASE = ["localhost", "127.0.0.1", ""].includes(location.hostname)
       ? "http://localhost:3001/api/v1"
-      : "https://it4409-rbac-api.onrender.com/api/v1";
+      : "https://it4409-rbac-api-civy.onrender.com/api/v1";;
 
     const TOKEN_KEY = "rbac_token";
     const getToken = () => sessionStorage.getItem(TOKEN_KEY);
